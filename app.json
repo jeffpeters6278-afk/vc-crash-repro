@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "vc-crash-repro",
+    "slug": "vc-crash-repro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vccrashrepro",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.example.vccrashrepro",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera access for minimal Vision Camera crash reproduction."
+      }
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
